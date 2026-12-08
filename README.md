@@ -1,16 +1,105 @@
-# React + Vite
+# 💰 Assistente Financeiro Inteligente
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Sobre o projeto
 
-Currently, two official plugins are available:
+O Assistente Financeiro Inteligente é uma aplicação web desenvolvida para facilitar a consulta e a compreensão de informações financeiras por meio de uma interface de chat.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O projeto permite visualizar saldos, receitas, despesas e transações, além de realizar perguntas em linguagem natural por meio de um assistente interativo.
 
-## React Compiler
+A proposta é demonstrar como a Inteligência Artificial e o protocolo MCP (Model Context Protocol) podem conectar aplicações a fontes externas de dados financeiros.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Importante:** esta versão utiliza exclusivamente dados fictícios para fins educacionais. Não existe conexão com contas bancárias reais.
 
-## Expanding the ESLint configuration
+## 🎯 Objetivos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Desenvolver uma interface de chat financeiro.
+- Facilitar a consulta de informações bancárias.
+- Apresentar receitas, despesas e saldos.
+- Explorar a integração entre IA e MCP.
+- Estudar a utilização de serviços financeiros, como Pluggy e Plaid.
+
+## 🛠️ Tecnologias utilizadas
+
+- React – desenvolvimento da interface.
+- Vite – ambiente de desenvolvimento.
+- JavaScript – lógica da aplicação.
+- CSS – estilização e layout.
+- Axios – biblioteca para comunicação HTTP.
+- Lucide React – biblioteca de ícones.
+- Visual Studio Code – ambiente de desenvolvimento.
+
+## 📌 Funcionalidades implementadas
+
+- Painel de visão geral financeira.
+- Exibição de saldo fictício.
+- Resumo de receitas e despesas.
+- Histórico de transações.
+- Interface de chat interativa.
+- Respostas simuladas para perguntas financeiras.
+- Navegação entre as áreas do aplicativo.
+
+## 🚀 Como executar o projeto
+
+### Pré-requisitos
+
+- Node.js
+- NPM
+- Git
+- Visual Studio Code
+
+### Instalação
+
+1. Clone o repositório:
+
+```bash
+git clone URL_DO_SEU_REPOSITORIO
+```
+
+2. Entre na pasta do frontend:
+
+```bash
+cd assistente-financeiro/frontend
+```
+
+3. Instale as dependências:
+
+```bash
+npm install
+```
+
+4. Execute a aplicação:
+
+```bash
+npm run dev
+```
+
+5. Abra no navegador o endereço:
+
+```text
+http://localhost:5173/
+```
+
+## 🔄 Próximas melhorias
+
+- Implementar backend com Node.js.
+- Integrar o servidor MCP da Plaid.
+- Consultar contas, saldos e transações do ambiente Sandbox.
+- Explorar a documentação e os recursos da Pluggy.
+- Integrar um modelo de Inteligência Artificial para interpretar perguntas.
+- Implementar consultas por categoria, período e conta.
+- Proteger credenciais e variáveis de ambiente no backend.
+- Publicar a aplicação na internet.
+
+## 📚 Referência
+
+Projeto desenvolvido como atividade prática de aprendizado do curso Bradesco Agentes de IA – do zero à prática, da DIO.
+
+## 👨‍💻 Autor
+
+Desenvolvido como projeto de estudo em Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento web, backend Java, integração de serviços e Inteligência Artificial.
+
+---
+
+**Status:** Em desenvolvimento.
+
+**Aviso:** Os dados financeiros apresentados são fictícios e não representam informações bancárias reais.
